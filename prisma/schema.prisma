@@ -1,0 +1,21 @@
+// Prisma schema — https://pris.ly/d/prisma-schema
+// After changing models: `npm run db:migrate` (creates + applies a migration
+// and regenerates the client into src/generated/prisma).
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// Example model — uncomment, then run `npm run db:migrate -- --name init`
+// model User {
+//   id        String   @id @default(cuid())
+//   email     String   @unique
+//   name      String?
+//   createdAt DateTime @default(now())
+//   updatedAt DateTime @updatedAt
+// }

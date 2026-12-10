@@ -1,0 +1,17 @@
+node_modules
+dist
+coverage
+src/generated
+.git
+.github
+.husky
+.vscode
+.env
+.env.*
+!.env.example
+*.log
+Dockerfile
+docker-compose.yml
+.agents
+.claude
+.windsurf

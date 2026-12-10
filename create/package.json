@@ -1,0 +1,32 @@
+{
+  "name": "create-express-server-starter-kit",
+  "version": "1.0.0",
+  "description": "Create a production-ready Express 5 + TypeScript API in one command",
+  "keywords": [
+    "express",
+    "typescript",
+    "starter",
+    "template",
+    "boilerplate",
+    "api",
+    "rest",
+    "create",
+    "scaffold"
+  ],
+  "license": "ISC",
+  "type": "module",
+  "bin": {
+    "create-express-server-starter-kit": "index.js"
+  },
+  "files": [
+    "index.js",
+    "template"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-template.js",
+    "prepack": "node scripts/sync-template.js"
+  }
+}

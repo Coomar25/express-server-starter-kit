@@ -47,5 +47,14 @@ export default defineConfig(
     files: ["scripts/**/*.ts", "src/config/env.ts"],
     rules: { "no-console": "off" },
   },
+  // >>> repo-only (stripped from the published template)
+  { ignores: ["create/template/"] },
+  {
+    // The create-express-server-starter-kit CLI is plain JavaScript with no tsconfig
+    files: ["create/**/*.js"],
+    extends: [tseslint.configs.disableTypeChecked],
+    rules: { "no-console": "off" },
+  },
+  // <<< repo-only
   prettier,
 );

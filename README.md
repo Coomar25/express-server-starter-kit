@@ -117,11 +117,28 @@ When you open the project, VS Code suggests these extensions from `.vscode/exten
 
 ### Step 1: Get the code
 
-Choose one:
+**Fastest way (recommended):** one command creates the project for you.
+
+```bash
+npm create express-server-starter-kit@latest my-api
+cd my-api
+```
+
+`my-api` is your project's folder name. Leave it out and you will be asked for one. This command:
+
+1. copies every template file into `my-api/`;
+2. sets `"name"` in `package.json` to your project name and `"version"` to `0.1.0`;
+3. creates `.env` from `.env.example`, with a freshly generated random `JWT_SECRET`;
+4. runs `git init` (needed for the pre-commit hook);
+5. runs `npm install`.
+
+So if you used it, **Steps 3 and 4 below are already done** and you can go straight to Step 5. Options: `--skip-install` (don't run `npm install`), `--skip-git` (don't run `git init`), `--help`. It also works with `pnpm create`, `yarn create` and `bun create`.
+
+**Or do it by hand.** Choose one:
 
 ```bash
 # A) Clone the repository
-git clone <repository-url> my-api
+git clone https://github.com/Coomar25/express-server-starter-kit.git my-api
 cd my-api
 
 # B) Copy the folder without its git history, then start fresh

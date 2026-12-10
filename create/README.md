@@ -29,6 +29,8 @@ Then open http://localhost:3000/docs.
 
 The generated project's `README.md` is a complete guide covering every file, every convention, and a step-by-step tutorial.
 
+Source code, issues and the full guide: [github.com/Coomar25/express-server-starter-kit](https://github.com/Coomar25/express-server-starter-kit).
+
 ## Options
 
 ```bash

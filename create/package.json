@@ -13,6 +13,15 @@
     "create",
     "scaffold"
   ],
+  "homepage": "https://github.com/Coomar25/express-server-starter-kit#readme",
+  "bugs": {
+    "url": "https://github.com/Coomar25/express-server-starter-kit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Coomar25/express-server-starter-kit.git",
+    "directory": "create"
+  },
   "license": "ISC",
   "type": "module",
   "bin": {

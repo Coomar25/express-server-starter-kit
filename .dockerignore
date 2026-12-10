@@ -15,3 +15,7 @@ docker-compose.yml
 .agents
 .claude
 .windsurf
+# >>> repo-only
+create
+*.tgz
+# <<< repo-only
